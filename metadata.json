@@ -1,0 +1,6 @@
+{
+  "name": "KAVYRRA — Culture. Music. Experiences.",
+  "description": "KAVYRRA is a premium entertainment and experiential events company creating music festivals, exclusive nightlife, and cultural experiences across Nigeria and international destinations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
